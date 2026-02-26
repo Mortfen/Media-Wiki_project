@@ -1,0 +1,25 @@
+{
+  "name": "rems",
+  "author": "Mosin Roman",
+  "url": "https://www.mediawiki.org/wiki/Extension:rems",
+  "description": "This extension allows removing a row from MySQL databases in your wiki.",
+  "version": "1.0",
+  "license-name": "GPL-2.0-or-later",
+  "type": "parserhook",
+  "manifest_version": 1,
+  "AutoloadClasses": {
+    "RemsHook": "src/RemsHook.php"
+  },
+  "Hooks": {
+    "ParserFirstCallInit": [ "RemsHook::onParserFirstCallInit" ]
+  },
+  "MessagesDirs": {
+    "rems": [ "i18n" ]
+  },
+  "config": {
+    "RemsConfig": {
+      "TableName": null,
+      "RowId": null
+    }
+  }
+}
